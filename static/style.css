@@ -1,0 +1,46 @@
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+.card {
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    border: none;
+    border-radius: 15px;
+}
+
+.card-header {
+    border-radius: 15px 15px 0 0 !important;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.btn {
+    border-radius: 10px;
+}
+
+.navbar {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.expense-row:hover {
+    background-color: #f8f9fa;
+    transform: scale(1.01);
+    transition: transform 0.2s;
+}
+
+.chart-container {
+    position: relative;
+    height: 300px;
+}
